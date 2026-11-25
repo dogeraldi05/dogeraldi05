@@ -91,5 +91,5 @@ That work is where my analytics habit started. An account scoring model doubled 
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/douglas-geraldi) / 
-[e-mail](dogeraldi05@gmail.com)
+[e-mail](dogeraldi@gmail.com)
 
